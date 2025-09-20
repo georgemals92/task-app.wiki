@@ -1,5 +1,3 @@
-# Day 2 Cheatsheet – Layouts & Routing in React
-
 ## **Goal:**
 
 * Create a reusable layout component
