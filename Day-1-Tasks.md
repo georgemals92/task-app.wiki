@@ -1,5 +1,3 @@
-# Day 1 Cheatsheet – React + Vite + Tailwind + GitHub Setup
-
 ## 1️⃣ Create project folder & initialize Vite + React
 
 ```bash
