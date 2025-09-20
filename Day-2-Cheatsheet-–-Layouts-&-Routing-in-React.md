@@ -8,13 +8,10 @@
 
 Preliminary Notes
 
-Vite includes a minimal CSS reset and sometimes default styles that may affect Tailwind utilities.
-
-Recommendation: Clean up App.css or any default CSS from Vite.
-
-Tailwind already includes a modern reset via @tailwind base, so you do not need an additional global CSS reset unless you want a very specific one.
-
-Remove unused Vite styles to prevent conflicts, e.g., App.css default classes.
+* Vite includes a minimal CSS reset and sometimes default styles that may affect Tailwind utilities.
+* Recommendation: Clean up App.css or any default CSS from Vite.
+* Tailwind already includes a modern reset via @tailwind base, so you do not need an additional global CSS reset unless you want a very specific one.
+* Remove unused Vite styles to prevent conflicts, e.g., App.css default classes.
 
 ## **1️⃣ Folder structure for components and pages**
 
